@@ -1,0 +1,36 @@
+title: Paweł Tomaszewski
+subtitle: "Notatki, projekty i artykuły"
+description: Strona domowa, notatki i projekty
+locale: pl-PL
+minimal_mistakes_skin: dark
+date_format: "%d.%m.%Y"
+
+google_analytics: [Your Google Analytics tracking ID]
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+footer:
+  links:
+    - label: LinkedIn
+      icon: fab fa-fw fa-linkedin
+      url: https://www.linkedin.com/in/paweltomaszewski/
+    - label: GitHub
+      icon: fab fa-fw fa-github
+      url: https://github.com/crooveck
+    - label: Instagram
+      icon: fab fa-fw fa-instagram
+      url: https://www.instagram.com/pavel.tomashevsky/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      read_time: true
+      sidebar:
+        - title: MENU
+          nav: sidebar

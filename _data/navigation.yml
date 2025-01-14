@@ -1,0 +1,10 @@
+main:
+  - title: O mnie
+    url: /o-mnie/
+  - title: CV
+    url: /cv/
+
+sidebar:
+  - title: Test 123
+    url: /test123/
+    
